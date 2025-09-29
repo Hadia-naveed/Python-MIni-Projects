@@ -1,0 +1,9 @@
+{
+    "hello": "Hi there! How can I help you?",
+    "hi": "Hello! What can I do for you today?",
+    "bye": "Goodbye! Have a nice day!",
+    "thanks": "You're welcome!",
+    "order status": "You can check your order status by logging into your account.",
+    "return policy": "Our return policy allows returns within 30 days of purchase.",
+    "payment methods": "We accept credit card, debit card, and PayPal."
+}
